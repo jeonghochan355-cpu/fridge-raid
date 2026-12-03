@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>냉장고 털이</title>
+  <meta name="description" content="자취생을 위한 냉장고 털이 - 남은 재료로 만들 수 있는 요리와 레시피를 알려드려요." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>🧊 냉장고 털이</h1>
+    <p>냉장고에 있는 재료를 골라보세요. 만들 수 있는 요리를 알려드릴게요!</p>
+  </header>
+
+  <main>
+    <section class="picker" aria-labelledby="picker-title">
+      <div class="section-head">
+        <h2 id="picker-title">내 냉장고 재료</h2>
+        <button type="button" id="reset" class="text-btn">전체 해제</button>
+      </div>
+      <input type="search" id="search" placeholder="재료 검색 (예: 계란)" autocomplete="off" />
+      <div id="groups"></div>
+      <p class="note">💡 소금·설탕·간장·식용유·참기름·후추는 있다고 가정해요.</p>
+    </section>
+
+    <section class="results" aria-live="polite">
+      <div class="section-head">
+        <h2>만들 수 있는 요리</h2>
+        <label class="toggle"><input type="checkbox" id="quick" /> 15분 이내만</label>
+      </div>
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <div class="selected-bar" id="selected-bar" hidden>
+    <span id="selected-count"></span>
+    <a href="#results" class="bar-btn">결과 보기 ↓</a>
+  </div>
+
+  <dialog id="detail">
+    <article id="detail-body"></article>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
